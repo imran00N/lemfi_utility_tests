@@ -1,0 +1,17 @@
+# Installed dependencies
+node_modules/
+
+# Generated test reports
+coverage/
+.vitest/
+
+# Local environment settings
+.env
+.env.*
+
+# Operating-system files
+.DS_Store
+Thumbs.db
+
+# Debug logs
+npm-debug.log*
