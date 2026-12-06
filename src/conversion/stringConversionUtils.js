@@ -4,7 +4,7 @@
  * @returns {number}
  */
 export function toNumber(str) {
-  return parseInt(str);
+  return Number(str);
 }
 
 /**
