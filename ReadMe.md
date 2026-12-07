@@ -5,9 +5,14 @@
 Unit tests for the supplied JavaScript utility library, using a
 LemFi-inspired money-transfer scenario.
 
-Coverage includes the entire source library. Testing is limited
-to the 10 functions selected through MoSCoW prioritization;
-tests for the remaining selected functions are still being added.
+The test suite covers 10 functions selected through MoSCoW
+prioritization. The latest local run recorded 113 passing cases
+and two skipped rounding cases linked to issue #3.
+
+Coverage reporting includes all JavaScript files under src,
+including functions deliberately excluded from testing.
+The overall percentage therefore measures whole-library
+coverage, not coverage of only the selected functions.
 
 ## Run locally
 
